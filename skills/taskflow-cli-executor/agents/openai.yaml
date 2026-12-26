@@ -1,0 +1,7 @@
+interface:
+  display_name: "TaskFlow CLI Executor"
+  short_description: "Manage and execute authorized TaskFlow tasks with tf"
+  default_prompt: "Use $taskflow-cli-executor to list TaskFlow tasks awaiting a reply in this project without making changes."
+
+policy:
+  allow_implicit_invocation: true
